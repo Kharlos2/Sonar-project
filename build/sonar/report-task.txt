@@ -1,0 +1,6 @@
+projectKey=sonar-project
+serverUrl=http://localhost:9000
+serverVersion=25.8.0.112029
+dashboardUrl=http://localhost:9000/dashboard?id=sonar-project
+ceTaskId=d54c373a-effd-49aa-8049-fdb024e65588
+ceTaskUrl=http://localhost:9000/api/ce/task?id=d54c373a-effd-49aa-8049-fdb024e65588
