@@ -1,0 +1,52 @@
+# Java compiled files
+*.class
+*.jar
+*.war
+*.ear
+
+# Gradle
+/.gradle/
+build/
+out/
+
+# IntelliJ IDEA
+/.idea/
+*.iml
+.idea_modules/
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/dictionaries
+
+# Eclipse (por si acaso)
+.classpath
+.project
+.settings/
+
+# Gradle wrapper binary
+gradle/wrapper/gradle-wrapper.jar
+
+# Logs and runtime
+*.log
+logs/
+*.pid
+tmp/
+temp/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# Environment / secrets
+.env
+*.keystore
+*.jks
+
+# Distribution / packaging
+/dist/
+/tmp/
+
+# Other
+*.swp
+*~

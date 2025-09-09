@@ -21,7 +21,7 @@ sonar {
         property("sonar.projectKey", "sonar-project")
         property("sonar.projectName", "sonar-project")
         property("sonar.host.url", "http://localhost:9000")
-        property("sonar.login", "sqp_93d3c597868cf445c3736f0ecd6c3f35780f4228") // Reemplazar con tu token real
+        property("sonar.login", "sqp_79eb91bf459a514257f1202a28a3d86ad8ed7d00") // Reemplazar con tu token real
     }
 }
 tasks.test {
