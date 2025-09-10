@@ -1,15 +1,10 @@
-package org.example.Models;
-
-import org.example.Models.RoomStatus;
+package org.example.models;
 
 public class Room {
 
     private String id;
     private RoomStatus status;
-
-    public int price;
-
-    private String hidden = "secret";
+    private int price;
 
     public Room(String id, RoomStatus s, int p) {
         this.id = id;
@@ -29,8 +24,11 @@ public class Room {
         this.status = s;
     }
 
-    // redundante
     public int getPrice() {
         return price;
+    }
+
+    public void setPrice(int price) {
+        this.price = price;
     }
 }

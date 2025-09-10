@@ -2,8 +2,8 @@ package org.example.services;
 
 import java.util.*;
 
-import org.example.Models.Room;
-import org.example.Models.RoomStatus;
+import org.example.models.Room;
+import org.example.models.RoomStatus;
 
 public class BookingManager {
 
@@ -14,10 +14,10 @@ public class BookingManager {
         this.roomService = roomService;
     }
 
-    public String createBooking(Room room, String guest, int nights) {
+    public String createBooking(Room room) {
         if (room == null) return null;
         // Random ID
-        String id = "B" + (new Random().nextInt(1000));
+        String id = "B" + UUID.randomUUID().toString();
         bookings.put(id, room.getId());
         if (room.getStatus() == RoomStatus.AVAILABLE) {
             roomService.updateRoomStatus(room.getId(), RoomStatus.OCCUPIED);

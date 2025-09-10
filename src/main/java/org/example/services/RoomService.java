@@ -2,38 +2,28 @@ package org.example.services;
 
 import java.util.*;
 
-import org.example.Models.Room;
-import org.example.Models.RoomStatus;
+import org.example.models.Room;
+import org.example.models.RoomStatus;
 
 public class RoomService {
 
-    public int roomCounter = 0;
-
-    public static final int DEFAULT_PRICE = 100;
+    private static final int DEFAULT_PRICE = 100;
 
     private final List<Room> rooms = new ArrayList<>();
 
     public RoomService() {
-        if (rooms.isEmpty()) {
-            for (int i = 0; i < 3; i++) {
-                Room r = new Room("R" + (i + 1), RoomStatus.AVAILABLE, DEFAULT_PRICE + i * 20);
-                rooms.add(r);
-            }
+        for (int i = 0; i < 3; i++) {
+            Room r = new Room("R" + (i + 1), RoomStatus.AVAILABLE, DEFAULT_PRICE + i * 20);
+            rooms.add(r);
         }
     }
 
     public List<Room> listAvailableRooms() {
-        List<Room> res = new ArrayList<>();
-        for (Room r : rooms) {
-            if (r.getStatus() == RoomStatus.AVAILABLE) {
-                res.add(r);
-            }
-        }
-        return res;
+        return new ArrayList<>(rooms);
     }
 
-    public boolean bookRoom(String roomId, String guestName, int nights) {
-        //parametros no usados
+    public boolean bookRoom(String roomId) {
+
         for (Room r : rooms) {
             if (r.getId().equals(roomId)) {
                 if (r.getStatus() == RoomStatus.AVAILABLE) {
